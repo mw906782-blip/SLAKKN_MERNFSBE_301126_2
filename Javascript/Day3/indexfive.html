@@ -1,0 +1,21 @@
+<script>
+    let numbers = [8, 3, 1, 1, 2, 5]
+
+    let small = Infinity;
+
+    let secondSmall = Infinity;
+
+    for(let i = 0; i < numbers.length; i++){
+        if(numbers[i] < small){
+            secondSmall = small;
+            small = numbers[i]
+        }else if(numbers[i] > small && numbers[i] < secondSmall){
+            secondSmall = numbers[i]
+        }
+    }
+    if(secondSmall === Infinity ){
+    console.log("no smallest number")
+    }else{
+        console.log(secondSmall);
+    }
+</script>
