@@ -1,0 +1,17 @@
+<script>
+    const course = [ { name: "React", price: 20000 },
+    { name: "JS", price: 10000 },
+    { name: "Node", price: 30000 },
+    { name: "HTML", price: 15000 },
+    { name: "CSS", price: 15000 }]
+
+    const totalPrice = course.reduce((a,c)=>{
+        return a + c.price
+    }, 0)
+
+    const average = totalPrice / course.length;
+
+    console.log("Total Price " + totalPrice);
+    console.log("Average Price " + average)
+    
+</script>
