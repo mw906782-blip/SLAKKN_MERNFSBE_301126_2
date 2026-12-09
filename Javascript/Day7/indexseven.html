@@ -1,0 +1,24 @@
+<script>
+    const cart = [
+    { name: "Keyboard", price: 800, quantity: 2 },
+    { name: "Mouse", price: 500, quantity: 0 },
+    { name: "Headset", price: 1200, quantity: 1 }
+];
+
+const selectProduct = cart.filter((i)=>{
+    return i.quantity > 0;
+})
+
+const productDetail = selectProduct.map((i)=>{
+    return{
+        name: i.name,
+        subtotal: i.price * i.quantity
+    }
+})
+
+const bill = productDetail.reduce((value, i)=>{
+    return value + i.subtotal
+}, 0)
+console.log(productDetail)
+console.log(bill)
+</script>
