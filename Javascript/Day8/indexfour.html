@@ -1,0 +1,32 @@
+<script>
+    const data = () => {
+        return new Promise((resolve, reject) => {
+            
+            setTimeout(()=>{
+                let success = true
+                if(success){
+                    resolve("Data Received Successfully");
+                }else{
+                    reject("Unable to Fetch Data");
+                    
+                }
+            }, 3000)
+        })
+    }
+    const getData = async () => {
+
+        console.log("Loading ...");
+        
+        try{
+            const result  = await data()
+            console.log(result);
+            
+        } catch (error) {
+            console.log(error);
+        } finally{
+            console.log("Process Completed");
+            
+        }
+    }
+    getData()
+</script>

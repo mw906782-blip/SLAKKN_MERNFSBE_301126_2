@@ -1,0 +1,38 @@
+<script>
+    const number = (num) => {
+        return new Promise((resolve, reject) => {
+            if(num % 2 === 0){
+                resolve("Even Number")
+            }else{
+                reject("Odd Number")
+            }
+        });
+    }
+
+    number(10)
+    .then((result) => {
+        console.log(result)
+    })
+    .catch((error) => {
+        console.log(error);
+        
+    })
+    .finally(() => {
+        console.log("Process Completed");
+        
+    })
+
+    number(7)
+    .then((result) => {
+        console.log(result)
+    })
+    .catch((error) => {
+        console.log(error);
+        
+    })
+    .finally(() => {
+        console.log("Process Completed");
+        
+    })
+
+</script>
