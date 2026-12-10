@@ -1,4 +1,4 @@
-import Footer from "./Footer"
+
 
 const Navbar = () => {
   return (
@@ -13,7 +13,7 @@ const Navbar = () => {
             <a href="#">Help</a>
         </div>
     </div>
-    <Footer/>
+    
 
     </>
   )
