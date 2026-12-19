@@ -1,0 +1,34 @@
+
+.div{
+  align-items: center;
+  text-align: center;
+}
+
+.Button{
+  display: flex;
+  gap: 15px;
+}
+
+.parent{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+}
+.Button button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: rgb(255, 255, 0);
+  color: white;
+  font-size: 16px;
+}
+
+.Button button:hover {
+  background-color: rgb(236, 202, 5);
+}
+
+
+        
